@@ -1,24 +1,20 @@
 class Solution {
 public:
     int mySqrt(int x) {
-        int target=x;
-        int s=0;
-        int e=target;
-        int ans=-1;
-        while(s<=e){
-            long long int mid=s+(e-s)/2;
-            long long int prod=mid*mid;
-            if(prod==target){
+        int left = 0;
+        int right = x;
+        int ans = -1;
+        while(left <= right) {
+            long long mid = left + (right - left) / 2;
+            if(mid * mid == x) {
                 return mid;
-            }
-            if(prod>target){
-                e=mid-1;
-            }
-            if(prod<target){
-                ans=mid;
-                s=mid+1;
+            } else if(mid * mid > x) {
+                right = mid -1;
+            } else {
+                ans = mid;
+                left = mid + 1;
             }
         }
         return ans;
-        }
+    }
 };
