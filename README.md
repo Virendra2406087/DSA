@@ -2052,4 +2052,8 @@ Problem
 |  |
 | ------- |
 | [2097-valid-arrangement-of-pairs](https://github.com/Virendra2406087/DSA/tree/master/2097-valid-arrangement-of-pairs) |
+## Ternary Search
+|  |
+| ------- |
+| [0852-peak-index-in-a-mountain-array](https://github.com/Virendra2406087/DSA/tree/master/0852-peak-index-in-a-mountain-array) |
 <!---LeetCode Topics End-->
