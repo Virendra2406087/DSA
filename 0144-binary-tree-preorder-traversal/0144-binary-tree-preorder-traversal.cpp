@@ -11,18 +11,17 @@
  */
 class Solution {
 public:
-    void solve(TreeNode* root,vector<int>& ans){
-        if(root==nullptr){
-            return ;
+    void preOrder(TreeNode* root,vector<int>& ans) {
+        if(root == nullptr) {
+            return;
         }
-        // NLR
         ans.push_back(root->val);
-        solve(root->left,ans);
-        solve(root->right,ans);
+        preOrder(root->left,ans);
+        preOrder(root->right,ans);
     }
     vector<int> preorderTraversal(TreeNode* root) {
         vector<int>ans;
-        solve(root,ans);
+        preOrder(root,ans);
         return ans;
     }
 };
