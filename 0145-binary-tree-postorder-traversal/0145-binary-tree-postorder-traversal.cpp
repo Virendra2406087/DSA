@@ -10,19 +10,18 @@
  * };
  */
 class Solution {
-public:
-    void solve(TreeNode* root,vector<int>& ans){
-        if(root==nullptr){
+public: 
+    void postOrder(TreeNode *root,vector<int>& ans) {
+        if(root == nullptr) {
             return;
         }
-        // LRN
-        solve(root->left,ans);
-        solve(root->right,ans);
+        postOrder(root->left,ans);
+        postOrder(root->right,ans);
         ans.push_back(root->val);
     }
     vector<int> postorderTraversal(TreeNode* root) {
         vector<int>ans;
-        solve(root,ans);
+        postOrder(root,ans);
         return ans;
     }
 };
