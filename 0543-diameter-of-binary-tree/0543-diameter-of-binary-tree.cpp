@@ -11,21 +11,21 @@
  */
 class Solution {
 public:
-    int depth(TreeNode* root){
-        if(root==nullptr){
+    int depth(TreeNode *root) {
+        if(root == nullptr) {
             return 0;
         }
-        int left=depth(root->left)+1;
-        int right=depth(root->right)+1;
-        return max(left,right);
+        int leftAns = depth(root->left);
+        int rightAns = depth(root->right);
+        return max(leftAns,rightAns) + 1;
     }
     int diameterOfBinaryTree(TreeNode* root) {
-        if(root==nullptr){
+        if(root == nullptr) {
             return 0;
         }
-        int option1=depth(root->left)+depth(root->right);
-        int option2=diameterOfBinaryTree(root->left);
-        int option3=diameterOfBinaryTree(root->right);
-        return max(option1,max(option2,option3));
+        int include1 = depth(root->left) + depth(root->right);
+        int include2 = diameterOfBinaryTree(root->left);
+        int include3 = diameterOfBinaryTree(root->right);
+        return max(include1,max(include2,include3));
     }
 };
