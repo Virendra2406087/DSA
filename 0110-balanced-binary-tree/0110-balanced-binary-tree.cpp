@@ -11,29 +11,29 @@
  */
 class Solution {
 public:
-    int height(TreeNode* root){
-        if(root==nullptr){
+    int depth(TreeNode *root) {
+        if(root == nullptr) {
             return 0;
         }
-        int left=height(root->left);
-        int right=height(root->right);
-        return max(left,right)+1;
+        int leftAns = depth(root->left);
+        int rightAns = depth(root->right);
+        return max(leftAns,rightAns) + 1;
     }
     bool isBalanced(TreeNode* root) {
-        if(root==nullptr){
+        if(root == nullptr) {
             return true;
         }
-        int left=height(root->left);
-        int right=height(root->right);
-        int diff=abs(left-right);
-        if(diff>1){
+        int leftAns = depth(root->left);
+        int rightAns = depth(root->right);
+        int diff = abs(leftAns-rightAns);
+        if(diff > 1) {
             return false;
-        }else{
-            bool leftAns=isBalanced(root->left);
-            bool rightAns=isBalanced(root->right);
-            if(leftAns==true && rightAns==true){
+        } else {
+            bool left = isBalanced(root->left);
+            bool right = isBalanced(root->right);
+            if(left == true && right == true) {
                 return true;
-            }else{
+            } else {
                 return false;
             }
         }
