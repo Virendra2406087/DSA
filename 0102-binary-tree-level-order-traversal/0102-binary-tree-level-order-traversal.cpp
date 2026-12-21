@@ -34,7 +34,7 @@ public:
                 if(frontNode->left != nullptr) {
                     q.push(frontNode->left);
                 }
-                if(frontNode -> right != nullptr) {
+                if(frontNode->right != nullptr) {
                     q.push(frontNode->right);
                 }
             }
