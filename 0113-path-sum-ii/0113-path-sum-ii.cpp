@@ -11,27 +11,27 @@
  */
 class Solution {
 public:
-    void solve(TreeNode* root,int targetSum,int sum,vector<int>& temp,vector<vector<int>>& ans){
-        if(root==nullptr){
+    void solve(TreeNode* root,int sum, int targetSum,vector<int>& temp,vector<vector<int>>& ans) {
+        if(root == nullptr) {
             return;
         }
-        sum=sum+root->val;
+        sum += root->val;
         temp.push_back(root->val);
-        if(root->left == nullptr && root->right == nullptr){
-            if(sum==targetSum){
+        if(root->left == nullptr && root->right == nullptr) {
+            if(sum == targetSum) {
                 ans.push_back(temp);
                 temp.pop_back();
                 return;
             }
         }
-        solve(root->left,targetSum,sum,temp,ans);
-        solve(root->right,targetSum,sum,temp,ans);
+        solve(root->left,sum,targetSum,temp,ans);
+        solve(root->right,sum,targetSum,temp,ans);
         temp.pop_back();
     }
     vector<vector<int>> pathSum(TreeNode* root, int targetSum) {
-        vector<vector<int>>ans;
+        vector<vector<int>> ans;
         vector<int>temp;
-        solve(root,targetSum,0,temp,ans);
+        solve(root,0,targetSum,temp,ans);
         return ans;
     }
 };
