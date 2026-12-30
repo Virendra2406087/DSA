@@ -182,6 +182,7 @@ Problem
 | [2053-kth-distinct-string-in-an-array](https://github.com/Virendra2406087/DSA/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2057-smallest-index-with-equal-value](https://github.com/Virendra2406087/DSA/tree/master/2057-smallest-index-with-equal-value) |
 | [2073-time-needed-to-buy-tickets](https://github.com/Virendra2406087/DSA/tree/master/2073-time-needed-to-buy-tickets) |
+| [2085-count-common-words-with-one-occurrence](https://github.com/Virendra2406087/DSA/tree/master/2085-count-common-words-with-one-occurrence) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/Virendra2406087/DSA/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Virendra2406087/DSA/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2090-k-radius-subarray-averages](https://github.com/Virendra2406087/DSA/tree/master/2090-k-radius-subarray-averages) |
@@ -354,6 +355,7 @@ Problem
 | [2006-count-number-of-pairs-with-absolute-difference-k](https://github.com/Virendra2406087/DSA/tree/master/2006-count-number-of-pairs-with-absolute-difference-k) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/Virendra2406087/DSA/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2062-count-vowel-substrings-of-a-string](https://github.com/Virendra2406087/DSA/tree/master/2062-count-vowel-substrings-of-a-string) |
+| [2085-count-common-words-with-one-occurrence](https://github.com/Virendra2406087/DSA/tree/master/2085-count-common-words-with-one-occurrence) |
 | [2094-finding-3-digit-even-numbers](https://github.com/Virendra2406087/DSA/tree/master/2094-finding-3-digit-even-numbers) |
 | [2099-find-subsequence-of-length-k-with-the-largest-sum](https://github.com/Virendra2406087/DSA/tree/master/2099-find-subsequence-of-length-k-with-the-largest-sum) |
 | [2196-create-binary-tree-from-descriptions](https://github.com/Virendra2406087/DSA/tree/master/2196-create-binary-tree-from-descriptions) |
@@ -482,6 +484,7 @@ Problem
 | [2053-kth-distinct-string-in-an-array](https://github.com/Virendra2406087/DSA/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/Virendra2406087/DSA/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [2062-count-vowel-substrings-of-a-string](https://github.com/Virendra2406087/DSA/tree/master/2062-count-vowel-substrings-of-a-string) |
+| [2085-count-common-words-with-one-occurrence](https://github.com/Virendra2406087/DSA/tree/master/2085-count-common-words-with-one-occurrence) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Virendra2406087/DSA/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/Virendra2406087/DSA/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2213-longest-substring-of-one-repeating-character](https://github.com/Virendra2406087/DSA/tree/master/2213-longest-substring-of-one-repeating-character) |
@@ -1659,6 +1662,7 @@ Problem
 | [2006-count-number-of-pairs-with-absolute-difference-k](https://github.com/Virendra2406087/DSA/tree/master/2006-count-number-of-pairs-with-absolute-difference-k) |
 | [2029-stone-game-ix](https://github.com/Virendra2406087/DSA/tree/master/2029-stone-game-ix) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/Virendra2406087/DSA/tree/master/2053-kth-distinct-string-in-an-array) |
+| [2085-count-common-words-with-one-occurrence](https://github.com/Virendra2406087/DSA/tree/master/2085-count-common-words-with-one-occurrence) |
 | [2248-intersection-of-multiple-arrays](https://github.com/Virendra2406087/DSA/tree/master/2248-intersection-of-multiple-arrays) |
 | [2404-most-frequent-even-element](https://github.com/Virendra2406087/DSA/tree/master/2404-most-frequent-even-element) |
 | [2442-count-number-of-distinct-integers-after-reverse-operations](https://github.com/Virendra2406087/DSA/tree/master/2442-count-number-of-distinct-integers-after-reverse-operations) |
